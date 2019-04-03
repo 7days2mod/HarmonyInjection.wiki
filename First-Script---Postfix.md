@@ -25,6 +25,7 @@ namespace HarmonyPatches
 A Postfix patch will run the code after the original method has executed.
 
 In this instance, we are patching ```WinFormConnection.initialize```
+
 'initialize' is a private method on the WinFormConnection class, which is the terminal window that you can have with a dedicated server.
 
 ```csharp
