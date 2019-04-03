@@ -25,3 +25,4 @@ protected void Awake()
 
 In addition to the patch the 0harmony.dll must be placed in the 7DaysToDie_Data/Managed folder. SDX will do this for you as part of the build process if you have the dll in your scripts folder.
 
+Next: [First Script - Postfix](https://github.com/7days2mod/HarmonyInjection/wiki/First-Script---Postfix)
