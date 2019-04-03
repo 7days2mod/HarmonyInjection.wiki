@@ -1,4 +1,4 @@
-Our first example is a Postfix patch
+Our first example is a Postfix patch for the terminal window of a dedicated server.
 
 WinFormConnectionPatch.cs
 ```csharp
@@ -26,7 +26,7 @@ A Postfix patch will run the code after the original method has executed.
 
 In this instance, we are patching ```WinFormConnection.initialize```
 
-'initialize' is a private method on the WinFormConnection class, which is the terminal window that you can have with a dedicated server.
+'initialize' is a private method on the WinFormConnection class, which is the terminal window for a dedicated server.
 
 ```csharp
 private void initialize()
