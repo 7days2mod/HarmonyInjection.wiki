@@ -1,4 +1,4 @@
-Harmony with SDX for 7 days to die.
+# Harmony with SDX for 7 days to die.
 
 Harmony is a library for c# https://github.com/pardeike/Harmony
 
@@ -10,7 +10,7 @@ This SDX patchscript https://github.com/7days2mod/HarmonyInjection/blob/master/P
 
 The script will add this to the GameManager.Awake method:
 
-```
+```csharp
 //GameManager
 protected void Awake()
 {
